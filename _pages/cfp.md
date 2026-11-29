@@ -103,7 +103,7 @@ Venue: Megaron Athens International Conference Centre (MAICC), Room: TBA</p>
 
 <h3>Submission details</h3>
 <h4>Submission link</h4>
-<p>We use OpenReview for all submissions. Link TBA.</p>
+<p>We use <a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/LInDA"> OpenReview</a> for all non-ARR submissions. </p>
 
 <h4>Submission dates</h4>
 More details are in the  [`Important Dates`](/dates/) tab.
@@ -119,12 +119,16 @@ More details are in the  [`Important Dates`](/dates/) tab.
 
 <h3>Multiple submissions</h3>
 <p>Following general ACL policy, archival papers must not be under review at another venue during the LInDA review period. We do not accept direct submissions that are under review at ARR, or that overlap with such a submission by more than 25%. Non-archival papers do not have this restriction.</p>
+
 <h3>Double-blind review</h3>
 <p>Review is double-blind. Papers must not include author names or affiliations. Cite your own work in the third person ("Smith et al. (2025) showed…", not "We showed…"). Links to code or data must be anonymized. Papers that do not follow these rules may be desk-rejected without review. We follow the <a href="https://www.aclweb.org/adminwiki/index.php/ACL_Policies_for_Review_and_Citation"> ACL Policies for Review and Citation</a>. There is no anonymity period: authors may post preprints during the review period.</p>
 
+<h3>Registration</h3>
+<p>Following ACL requirements, at least <b>one author</b> of each accepted paper must register for the workshop by <b>8 February 2027</b>. The registration can be virtual or in person, for the full conference or the workshop only.
+
 {% comment %}
 <h3>Presentation</h3>
-<p>At least one author of each accepted paper must register for the workshop and present the paper. Remote presentations are possible.</p>
+<p>At least <b>one author</b> of each accepted paper must register for the workshop and present the paper. Remote presentations are possible.</p>
 <h3>Best Paper Award</h3>
 <p>LInDA will give a Best Paper Award. All accepted archival papers are eligible. A committee of experts will select the winner. The committee will include members of the program committee and external researchers.</p>
 <h3>Participation and inclusion</h3>
