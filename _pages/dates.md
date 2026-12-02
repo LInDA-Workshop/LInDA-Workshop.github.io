@@ -11,22 +11,22 @@ title: "Important Dates"
       <th>Date</th>
     </tr>
     <tr>
-      <td>Direct submission deadline (archival papers)</td><td>December 15, 2026, suggested by ACL</td>
+      <td>Direct submission deadline (archival papers)</td><td>December 15, 2026</td>
     </tr>
     <tr>
-      <td>ARR commitment deadline (pre-reviewed papers)</td><td>December 22, 2026, suggested by ACL</td>
+      <td>ARR commitment deadline (pre-reviewed papers)</td><td>December 22, 2026</td>
     </tr>
     <tr>
-      <td>Direct submission deadline (non-archival papers)</td><td>December 15, 2026, suggested by ACL</td>
+      <td>Direct submission deadline (non-archival papers)</td><td>December 15, 2026</td>
     </tr>
     <tr>
-      <td>Notification of acceptance</td><td>January 5, 2027, suggested by ACL</td>
+      <td>Notification of acceptance</td><td>January 18, 2027</td>
     </tr>
     <tr>
-      <td>Camera-ready deadline</td><td>January 19, 2027, suggested by ACL</td>
+      <td>Camera-ready deadline</td><td>January 27, 2027</td>
     </tr>
     <tr>
-      <td>Workshop</td><td>March 13 or 14, 2027 (TBC)</td>
+      <td>Workshop</td><td>March 13, 2027 </td>
     </tr>
   </table></div>
   
