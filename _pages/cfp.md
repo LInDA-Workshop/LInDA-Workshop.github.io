@@ -108,9 +108,9 @@ Venue: Megaron Athens International Conference Centre (MAICC), Room: TBA</p>
 <h4>Submission dates</h4>
 More details are in the  [`Important Dates`](/dates/) tab.
 <ul>
-<li>Direct submissions (archival): December 15, 2026</li>
-<li>ARR commitment (archival, pre-reviewed papers): December 22, 2026</li>
-<li>Non-archival submissions: December 15, 2026</li>
+<li><a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/LInDA"> Direct submissions </a> (archival): December 15, 2026</li>
+<li><a href= "https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/LInDA_ARR_Commitment"> ARR commitment </a> (archival, pre-reviewed papers): December 22, 2026</li>
+<li><a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/LInDA"> Non-archival submissions </a>: December 15, 2026</li>
 </ul>
 
 
