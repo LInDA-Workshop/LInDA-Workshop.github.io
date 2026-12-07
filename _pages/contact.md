@@ -15,4 +15,4 @@ title: "Contact"
 <li> Have publications relevant to the workshop's topics.</li>
 <li> Be willing and able to review submissions within the workshop's review timeline.</li>
 </ul>
-<p>If you meet the requirements, please fill out the <a <href="https://docs.google.com/forms/d/e/1FAIpQLSey-P_dwqWjYXjY6dUWdHYeZS0Qhc6XqXAXgogVspsNyQ03Uw/viewform"> Google Form</a>; we will contact you if selected.</p>
+<p>If you meet the requirements, please fill out the <a href="https://docs.google.com/forms/d/e/1FAIpQLSey-P_dwqWjYXjY6dUWdHYeZS0Qhc6XqXAXgogVspsNyQ03Uw/viewform"> Google Form</a>; we will contact you if selected.</p>
