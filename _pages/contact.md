@@ -13,6 +13,7 @@ title: "Contact"
 <li> Currently in the final stage of their PhD or already hold a PhD (or higher).</li>
 <li> Have at least two publications at recognized main conference venues.</li>
 <li> Have publications relevant to the workshop's topics.</li>
+<li> Have related publications at NLP conferences.</li>
 <li> Be willing and able to review submissions within the workshop's review timeline.</li>
 </ul>
 <p>If you meet the requirements, please fill out the <a href="https://docs.google.com/forms/d/e/1FAIpQLSey-P_dwqWjYXjY6dUWdHYeZS0Qhc6XqXAXgogVspsNyQ03Uw/viewform"> Google Form</a>; we will contact you if selected.</p>
